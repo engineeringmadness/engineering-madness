@@ -428,6 +428,11 @@ html {
   border-radius: 12px;
 }
 
+.article > :first-child > img:only-child,
+.article > img:first-child {
+  margin-top: 0;
+}
+
 .article hr {
   margin: 3em 0;
   border: 0;

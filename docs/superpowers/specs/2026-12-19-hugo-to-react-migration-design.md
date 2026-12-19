@@ -331,6 +331,16 @@ npm run build
 
 Because this is a client-side SPA with path routes, the host must rewrite `/posts/*` to `index.html` so direct links and refreshes work. Static hosts without rewrites will return a 404 on direct article URLs.
 
+A `netlify.toml` is included with:
+
+- Build command `npm run build`.
+- Publish directory `dist`.
+- Node 22.
+- `NPM_FLAGS=--include=dev` so Netlify installs the build tooling.
+- A `/*` to `/index.html` rewrite for the client-side routes.
+
+If the Netlify UI is used instead of the config file, the build command should be `npm run build`, the publish directory should be `dist`, the runtime should be Node 22, and `NPM_FLAGS` should be `--include=dev`.
+
 No SSR or pre-render is configured. Social crawlers receive the document shell, not per-post metadata.
 
 ## 9. Cleanup

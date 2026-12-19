@@ -43,6 +43,10 @@ npm run lint
 npm run preview
 ```
 
+## Deployment
+
+Netlify builds with `npm run build` and publishes `dist`. `netlify.toml` pins Node 22, installs dev dependencies, and rewrites `/posts/*` to `index.html` so direct article links work.
+
 ## Structure
 
 ```text

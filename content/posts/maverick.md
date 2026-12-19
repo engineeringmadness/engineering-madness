@@ -2,7 +2,7 @@
 title: "Maverick"
 date: 2026-06-29T20:39:18+05:30
 draft: false
-pinned: false
+pinned: true
 summary: "The last stand"
 ---
 

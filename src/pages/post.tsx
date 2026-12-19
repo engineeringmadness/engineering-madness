@@ -48,7 +48,7 @@ export function PostPage() {
         )}
       </header>
 
-      <div className="mt-12 border-t border-hairline pt-10">
+      <div className="mt-8">
         {/* Post bodies are trusted local markdown from content/posts. */}
         <article className="article" dangerouslySetInnerHTML={{ __html: post.html }} />
       </div>

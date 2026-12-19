@@ -26,7 +26,7 @@ function Hero() {
             <span className="mt-1 block text-charcoal">Then I write about the madness.</span>
           </h1>
 
-          <p className="mt-8 max-w-2xl text-lg leading-7 text-body">
+          <p className="mt-8 max-w-4xl text-lg leading-7 text-body">
             Seven years and counting in financial services building backend systems, dynamic
             frontends, data platforms, and the pipelines that keep systems running. I also write
             about agentic coding &amp; platform engineering, and everything that breaks in between.

@@ -4,9 +4,18 @@
 
 [build.environment]
   NODE_VERSION = "22"
+  # sharp is a devDependency used at build time to generate per-post OG images
   NPM_FLAGS = "--include=dev"
 
+# The build writes static per-post HTML to dist/posts/<slug>/index.html with
+# Open Graph and Twitter meta tags. Existing files take precedence over this
+# non-forced rewrite, so crawlers get the post HTML and the SPA handles the rest.
 [[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
+
+[[headers]]
+  for = "/og/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"

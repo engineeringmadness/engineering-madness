@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Generated Open Graph images
+static/og/
+
 # Command Code local state
 .commandcode/
 

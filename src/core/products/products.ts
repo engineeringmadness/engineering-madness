@@ -19,7 +19,7 @@ export const products: Product[] = [
     name: 'Dux4j',
     description:
       'Simple, elegant Redux-like state management for Java. Unidirectional state and predictable updates without pulling a framework into your codebase.',
-    url: 'https://dux4j.engineeringmadness.dev/',
+    url: 'https://github.com/engineeringmadness/dux4j',
     meta: 'Java library · State management · Open source',
     image: '/dux4j.png',
   },

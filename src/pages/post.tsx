@@ -23,7 +23,7 @@ export function PostPage() {
   if (!post) return <NotFound />
 
   return (
-    <main id="main" className="mx-auto max-w-3xl px-6 pb-24 pt-16 md:pt-24">
+    <main id="main" className="mx-auto max-w-[62.4rem] px-6 pb-24 pt-16 md:pt-24">
       <a
         href="/#blog"
         className="inline-flex items-center gap-2 text-sm text-charcoal transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"

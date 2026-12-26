@@ -359,10 +359,6 @@ html {
   line-height: 1.4;
 }
 
-.article p {
-  margin: 0;
-}
-
 .article strong {
   color: var(--foreground);
   font-weight: 600;
@@ -407,7 +403,6 @@ html {
 }
 
 .article blockquote {
-  margin: 0;
   padding-left: 24px;
   border-left: 1px solid var(--hairline-strong);
   color: var(--charcoal);

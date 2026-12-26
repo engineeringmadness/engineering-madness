@@ -6,6 +6,8 @@ pinned: true
 summary: "Building your Agentic Workshop"
 ---
 
+![](/19.jpg)
+
 An atelier (French: [atəlje]) is the private workshop or studio of a professional artist in the fine arts, or of an architect. 2027 will be the year when the majority of code is written not by hand but by coding agents. That means it falls to us as software engineers to build and set up our own workshops — finely attuned to our individual styles — to avoid the avalanche of AI slop.
 
 ### Why do you need a workshop

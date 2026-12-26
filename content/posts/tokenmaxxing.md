@@ -12,7 +12,7 @@ For the uninitiated, Tokenmaxxing is a trend in the software industry where peop
 
 To understand the absurdity of this idea one has to fundamentally differentiate between Inputs, Outputs and Outcomes. When a human writes software the inputs could be time, documents, meetings etc. the output being lines of code written and the outcome being hopefully solving a business problem. 
 
-### Understanding the Stupidity
+### Understanding the Absurdity
 
 LOCs (line of code) which is basically a measurement of software engineering output was often used in the past to judge engineering performance. For any person with critical analysis skills it may be obvious that volume of code is not directly proportional to its quality and volume does not guarantee any outcome whatsoever. For instance we often write throwaway code to do experiments, build MVPs that don't make it to production. In other cases code may not be used due to change in business requirements or priorities.
 

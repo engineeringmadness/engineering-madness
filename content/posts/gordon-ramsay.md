@@ -28,7 +28,7 @@ Throughout the many TV series hosted by Ramsay, a key thing he highlights is his
 ## Less is More
 A Michelin star dish doesn’t have to be complicated with tons of different components. It does not have to be piled high with tons of food. It could be made with as little as three ingredients but still showcase the freshness and quality of the produce used. The additional components must serve a purpose whether it be visual appeal or elevating the flavor of the star ingredient. Despise redundant components. Editing and refining is what sets a apart the best dishes from the rest.
 
-## Calling out Bullshit
+## Calling out Nonsense
 >In the kitchen, you have a level of expectancy, you know who you work for and you know what he expects of you. But if you always ensure that the product you are delivering is what he wants, you’ll be in his good graces forever 
 >
 > — <cite>Maria Tampakis</cite>

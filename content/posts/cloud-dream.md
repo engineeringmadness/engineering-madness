@@ -36,24 +36,24 @@ Another neat trick is certifications. Props to whoever came up with this idea, I
 
 Time for a personal story.
 
-**Policy Folks** - We are doing credential management wrong. Storing database password in source code repository is very bad.
+**Security Team** - We are doing credential management wrong. Storing database passwords in a source code repository is not a good practice.
 
-**Me** - Ok, lets move keep it on the servers in a config file and restrict access to the file
+**Me** - Ok, let's keep them on the servers in a config file and restrict access to the file.
 
-**Policy Folks** - No, you need to use a secure credential management system from where the application will read the password and then connect to the database
+**Security Team** - No, you need to use a secure credential management system from where the application will read the password and then connect to the database.
 
-**Me** - Ok I guess
+**Me** - Ok, that makes sense.
 
-Few moments later... Developers spending humungous amounts of efforts migrating each and every account to a secure credential management system even for vendor products which don't give a crap about the Policy Folks.
+Few moments later... Developers spent a huge amount of effort migrating every account to a secure credential management system, even for vendor products that don't support it.
 
-**Policy Folks** - Now you need to migrate to new version of Postgres and We don't recommends using passwords to connect to PostgreSQL.
+**Security Team** - Now you need to migrate to a new version of Postgres, and we don't recommend using passwords to connect to PostgreSQL.
 
-**Me** - Uhh, How will we connect to the database then ?
+**Me** - How will we connect to the database then?
 
-**Policy Folks** - You will create an account and call the Microsoft authentication service to get a temporary token and use that to connect to the database
+**Security Team** - You will create an account and call the Microsoft authentication service to get a temporary token and use that to connect to the database.
 
-**Me** - But didn't we just migrate all accounts to a Secure credential management system so we can use passwords
+**Me** - But didn't we just migrate all accounts to a secure credential management system so we could use passwords?
 
-**Policy Folks** - We don't recommends using passwords. 
+**Security Team** - We don't recommend using passwords.
 
 ![jon stewart](/mindblown-jonstewart.gif)

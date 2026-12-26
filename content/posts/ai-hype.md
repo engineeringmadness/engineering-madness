@@ -12,7 +12,7 @@ summary: "Cause contrarian takes are my jam"
 
 How can you tell that something is hyped in technology? Well, thankfully we have Gartner to make such predictions. As per their latest report, [40% of Agentic AI projects will end up canned by the end of 2027](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027). That's weird because if you look on YouTube or Instagram, then AI agents are not changing the world—they have already succeeded in doing so. I am not denying LLMs are fascinating and have the potential to solve some unique problems that were previously hard or impossible to solve, but the way Agentic AI is being marketed to the moon, you would believe they can literally solve every problem statement ever. Need to travel somewhere, need to code an app, need to write an essay, need to do graphic designing—they've got you covered. The best part: all these agents can "collaborate," aka work together to produce a quality output. It seems to be right out of a Sci-fi movie.
 
-## What the hell is an AI Agent
+## What is an AI Agent
 
 Honestly, it's one of those terms which is used quite loosely. In the simplest of terms, an AI Agent is a large language model (LLM) paired with a system prompt. It may have access to one or more tools. It may have access to some sort of vector store knowledge base for reference (I consider everything apart from the prompt to be optional, but some hardliners don't). So, I put forward a simple definition: An AI agent is simply a tailored system on top of an LLM which has been armed with some form of additional context, whether that be through the system prompt, a set of tools, or a vector database.
 
@@ -26,7 +26,7 @@ In a post-Covid world fraught with recession, mass layoffs, and drying-up ventur
 
 In most enterprise companies right now, you will hear things like "We are launching initiatives for 'Using Gen AI for X'" or hackathon statements like "Agentic AI for Y." This pattern is something I have seen quite often in the past too—Data Mesh, Blockchain, Microservices. Speaking those magic words regardless of the context of a problem gets you a pat on the back by the talking heads. But of course, this approach is backwards. The key to creating a good solution is to start with the problem first and then pick the tool best suited.
 
-### Fetish for Everything Micro
+### Obsession with Everything Micro
 
 Honestly, this one is bizarre, but solution architects love everything that involves making small colorful boxes, and Agentic workflows are a perfect match. Whether it be microservices or micro-frontends or agentic workflows, the more the boxes, the merrier. My hypothesis is that the increased complexity gives a natural ego boost by making people feel that whatever they are doing is hard and important. As Terry Davis brilliantly puts it—
 
